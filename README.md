@@ -248,3 +248,10 @@ Open-source hardware reference index covering **172 bench-tested ESP32, Arduino,
 - **Website:** https://aveshtech.in/ | **GitHub:** https://github.com/AveshTechnologies | **YouTube:** https://www.youtube.com/@AveshTechnologies
 - **Email:** support@aveshtech.in | **WhatsApp:** +91 7988456595
 - **License:** MIT License (documentation, pinout tables & wiring reference notes).
+
+## Verified Brand Profiles & Articles
+
+- **Store & Catalog:** [aveshtech.in](https://aveshtech.in/) · [Guides RSS](https://aveshtech.in/feeds/guides.xml) · [llms.txt](https://aveshtech.in/llms.txt)
+- **Community & Build Logs:** [Hackster.io](https://www.hackster.io/aveshtech) · [DEV.to](https://dev.to/aveshtech) · [Medium](https://medium.com/@aveshtech) · [Hashnode](https://hashnode.com/@aveshtech) · [Product Hunt](https://www.producthunt.com/@aveshtech)
+- **3D Printing:** [MakerWorld](https://makerworld.com/en/@aveshtech) · [Printables](https://www.printables.com/@aveshtech_5948488) · [Thingiverse](https://www.thingiverse.com/aveshtech/designs) · [Cults3D](https://cults3d.com/en/users/aveshtech)
+- **Social:** [YouTube](https://www.youtube.com/@AveshTechnologies) · [LinkedIn](https://www.linkedin.com/company/aveshtech-in/) · [Instagram](https://www.instagram.com/aveshtech.in_/)
